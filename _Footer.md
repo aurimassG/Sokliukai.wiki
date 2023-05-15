@@ -1,0 +1,1 @@
+© Kauno technologijos universitetas, Šokliukai, 2023 m.
